@@ -18,7 +18,8 @@
                 "DEV": "true",
                 "SETTINGS_FOLDER": "L:\\RESSOURCES\\WIZZ\\Settings",
                 "PYTHONPATH": "${workspaceFolder}",
-                "FORCE_RAM_TRACKER_CONNECTION": "false"
+                "FORCE_RAM_TRACKER_CONNECTION": "false",
+                "WIZZARD_PIP_INDEX_URL": "http://wizzard:QDBOA0rKW2*8GePg@dockerquad.prs.vfx.int:27036/simple"
             }
         }
     ]

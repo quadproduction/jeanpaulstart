@@ -41,7 +41,6 @@ def get_installed_version(package: str) -> Version | None:
 def get_latest_version(package: str, index_url: str = None) -> Version | None:
     base = (index_url or "https://pypi.org/simple").rstrip("/")
     filenames = _extract_files_names_from_url(f"{base}/{package}/")
-
     versions = set()
     for filename in filenames:
         try:
@@ -83,7 +82,7 @@ def apply_(name, state, version=None, index_url=None, refresh_index=False):
         f"Installation of {name} in version {target}"
     )
 
-    command = ["uv", "pip", "install", f"{name}=={target}"]    
+    command = ["uv", "pip", "install", "--upgrade", f"{name}=={target}"]    
     if refresh_index:
         command.append('--refresh')
     if index_url:
